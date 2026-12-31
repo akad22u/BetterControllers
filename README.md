@@ -85,4 +85,16 @@ To update, run the newer installer. To uninstall, use **Settings > Apps > Instal
 
 BetterControllers makes no network connections. Settings are stored in your registry under `HKCU\Software\Controllers`. It reads the keyboard while you record a mapping or shortcut, and reads keyboard and mouse input for a keyboard and mouse player.
 
+## License
+
+BetterControllers is source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). This applies to all releases, including 1.0.0.
+
+It is free for personal and other noncommercial use. Charities, schools, public research, public safety and health organizations and government bodies also count as noncommercial.
+
+## Commercial use
+
+Commercial use needs a separate paid license. To ask for one, [open an issue](https://github.com/akad22u/BetterControllers/issues/new) titled "Commercial license". Issues are public, so leave out private details; we can continue privately from there.
+
+---
+
 BetterControllers is not affiliated with Microsoft or Sony. Xbox, PlayStation, DualSense and DualShock are trademarks of their owners.
